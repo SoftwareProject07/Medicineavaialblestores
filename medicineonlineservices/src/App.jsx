@@ -80,6 +80,8 @@ import AdminHistoryManager from "./ADMINDASHBOARDPANEL/AdminHistoryManager.jsx";
 import AdminHelpSupport from "./ADMINDASHBOARDPANEL/AdminHelpSupport.jsx";
 import AdminAndCustomerOfferApp from "./ADMINDASHBOARDPANEL/AdminAndCustomerOfferApp.jsx";
 import HAPPYCLIENT from "./Component/Admin/HAPPYCLIENT.jsx";
+import FiveMinDashboard from "./Component/User/FiveMinDashboard.jsx";
+import MasterDeliveryselecttype from "./Component/Admin/MASTER/MasterDeliveryselecttype.jsx";
 
 
 
@@ -236,6 +238,8 @@ if (loading) {
 {/* HAPPY CLINET */}
 
 <Route path="/happyclients" element={<HAPPYCLIENT />} />
+<Route path="/5mindashboard" element={<FiveMinDashboard />} />
+<Route path="/masterdeliveryselecttypes" element={<MasterDeliveryselecttype />} />
 
 
 {/* <Route path="/officeexecutivepanels" element={<OfficeExecutivePanel />} /> */}

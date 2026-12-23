@@ -75,6 +75,8 @@ import AdminHistoryManager from '../ADMINDASHBOARDPANEL/AdminHistoryManager.jsx'
 import AdminHelpSupport from '../ADMINDASHBOARDPANEL/AdminHelpSupport.jsx';
 import AdminAndCustomerOfferApp from '../ADMINDASHBOARDPANEL/AdminAndCustomerOfferApp.jsx';
 import HAPPYCLIENT from './Admin/HAPPYCLIENT.jsx';
+import FiveMinDashboard from './User/FiveMinDashboard.jsx';
+import MasterDeliveryselecttype from './Admin/MASTER/MasterDeliveryselecttype.jsx';
 // import OfficeExecutivePanel from './Admin/OfficeExecutivePanel.jsx';
 // import AdminMedicineList from '../ADMIN LIST/AdminMedicineList.jsx';
 // import BankMasterList from '../ADMIN LIST/BankMasterList.jsx';
@@ -202,6 +204,11 @@ export default function Routerpage() {
 
 {/* happy client react code  */}
 <Route path="/happyclients" element={<HAPPYCLIENT />} />  
+<Route
+  path="/5mindashboard"
+  element={<FiveMinDashboard />}
+/>
+<Route path="/masterdeliveryselecttypes" element={<MasterDeliveryselecttype />} />
 {/* <Route path="/officeexecutivepanels"  element={<OfficeExecutivePanel/> } /> */}
 
 

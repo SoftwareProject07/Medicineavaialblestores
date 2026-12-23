@@ -236,6 +236,16 @@ export default function Dashboard() {
           </Link>
 
           <ul className="modern-nav-menu">
+  
+            {/* <button
+  onClick={() => navigate("/5mindashboard")}
+  className="five-min-button"
+>
+  ⚡ 5 Min
+</button> */}
+
+            <li><Link to="/5mindashboard" className="modern-nav-item"><div className="modern-link-content"><i className="fa-solid fa-truck"></i><span>⚡ MINUTE</span></div></Link></li>
+
             <li>
               <button className={`modern-nav-item ${openDashboard ? "active" : ""}`} onClick={() => setOpenDashboard(!openDashboard)}>
                 <div className="modern-link-content">
